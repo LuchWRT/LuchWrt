@@ -2,7 +2,7 @@
 
 LuchWrt подключает устройства домашней сети к Luch VPN через роутер с OpenWrt. Подписку, локацию и маршрутизацию можно настроить на роутере в SSH-меню на русском или английском языке.
 
-**Текущий выпуск** — [v1.3.1](https://github.com/LuchWRT/LuchWrt/releases/tag/v1.3.1).
+**Текущий выпуск** — [v1.3.2](https://github.com/LuchWRT/LuchWrt/releases/tag/v1.3.2).
 
 ## Установка
 
@@ -13,10 +13,10 @@ LuchWrt подключает устройства домашней сети к L
 Подключитесь по SSH или откройте вкладку «Терминал» в LuCI, если она доступна. Скопируйте команду кнопкой в углу блока, вставьте её в терминал и нажмите **Enter**.
 
 ```sh
-(umask 077; f=$(mktemp) && trap 'rm -f "$f"' 0 && u='https://raw.githubusercontent.com/LuchWRT/LuchWrt/ab050173270dc17570c4b0e31c98cbce10807780/install-v1.3.1.sh' && (ulimit -f 256 && if curl -fsL -m 60 -o "$f" "$u" 2>/dev/null; then :; else wget -T 60 -O "$f" "$u"; fi) && printf '%s  %s\n' 24da22893d2b682eb1fbafaa77544c3f6a42700d0b51ca5a8c9193e6cf094d87 "$f" | sha256sum -c - && sh "$f")
+(umask 077; f=$(mktemp) && trap 'rm -f "$f"' 0 && u='https://raw.githubusercontent.com/LuchWRT/LuchWrt/37d2a26da5b5b384ebb11a0a6d8194ad5a8dcf3f/install-v1.3.2.sh' && (ulimit -f 256 && if curl -fsL -m 60 -o "$f" "$u" 2>/dev/null; then :; else wget -T 60 -O "$f" "$u"; fi) && printf '%s  %s\n' 810dd0deff2799b352ba06c304be87722541b71e23ff852bc60fef949d833f34 "$f" | sha256sum -c - && sh "$f")
 ```
 
-[Короткая команда в виде обычного текста](docs/install-command-v1.3.1-short.txt). Если в прошивке нет средства скачивания по HTTPS или проверки SHA-256, используйте [полную команду](docs/install-command-v1.3.1.txt). Она установит недостающие утилиты через apk или opkg.
+[Короткая команда в виде обычного текста](docs/install-command-v1.3.2-short.txt). Если в прошивке нет средства скачивания по HTTPS или проверки SHA-256, используйте [полную команду](docs/install-command-v1.3.2.txt). Она установит недостающие утилиты через apk или opkg.
 
 Загрузка файлов установки может занять несколько минут. Когда откроется меню, выберите язык, добавьте ссылку на подписку и выберите локацию. Если установка остановилась с ошибкой, откройте [инструкцию по устранению проблем](docs/INSTALLATION_HELP.md).
 
