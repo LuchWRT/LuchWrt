@@ -50,36 +50,36 @@ case "$(uname -m):$arch" in
 esac
 
 case "$release:$arch" in
-    17.01.7:x86_64) digest='66afb599970228bb5d868f3861951abf96b0cd212faa216d18050fd102d0c948' ;;
-    18.06.9:x86_64) digest='cf50fdee15f49d837529cd99704f0e10f6e8cb44bbe8b71a6a84621cb8b9461f' ;;
-    19.07.10:x86_64) digest='7b9f69ac6f9afaa64d19bc1b347fb5ceed526386db2013862b01adda54d3a6ca' ;;
-    21.02.7:x86_64) digest='93041db18ad8cc7ebdc1969ec7573074559689436165ead7af765d3003120086' ;;
-    22.03.7:aarch64_cortex-a53) digest='ecea27cae92237515bace478e8044d27a0c99f7c181e13dd2a1600549d7ecc4a' ;;
-    22.03.7:x86_64) digest='2fe574e08b0ba3e904a2204e4ec49eb347c3720711b5ed91d5348787a96b49ae' ;;
-    23.05.6:aarch64_generic) digest='2c3c180bc1b102b49565c7e753f3102bae4663467d7f6dfd2794d1ebd94c5d6c' ;;
-    23.05.6:arm_cortex-a15_neon-vfpv4) digest='fbd4ef258fe25194b170afd31035ff9b86fd53a7f86b584d326d973ec4612835' ;;
-    23.05.6:x86_64) digest='e37595faced97b238085590f23565ebc706522c8ccaf7e17f39391c324d383e7' ;;
-    24.10.8:aarch64_generic) digest='74d792304b05816f9ab37c366d8b682767c50a7d72a8b3a36ffea4537ac7518a' ;;
-    24.10.8:arm_cortex-a15_neon-vfpv4) digest='5327bfbcedaa6c7f349a7141f2663af725d4399fbab648ed6f50348830c22526' ;;
-    24.10.8:i386_pentium4) digest='d1019975121cb4389a60b4effa0fda89c9bc51afe45cb45267139b90d34f2b35' ;;
-    24.10.8:x86_64) digest='9948740938b106450aaf3af15b3c413cc15394337f0c013ca8feccf7b3389f11' ;;
-    25.12.4:aarch64_generic) digest='cfaf322c9a3991bedd8ff04f0379d05c5140bf142b9b11c2b207f339dd0fcd1f' ;;
-    25.12.5:aarch64_generic) digest='acdeffa16d392b14c83cfc706a98b924c52e0408bdf9f2e3bf6e000c8574f1e6' ;;
-    25.12.5:arm_cortex-a15_neon-vfpv4) digest='e2586f0b7f6b9e4b2180701af827cfc9f3ed917ef38998c932bd04a5914e1dd1' ;;
-    25.12.5:i386_pentium4) digest='fe6872949bf2bb065d1e7d331c9a5ab13da7f2559cf6afdbf12b088401827054' ;;
-    25.12.5:x86_64) digest='cce8d6dd14264d2665789b8b314219b68aea4a93c8c380f0001c7138d232fc5b' ;;
-    25.12.6:aarch64_generic) digest='cc1eaa9ef74ad47ed5c2f9c2b540152a95bc03b9db172f5536445750f93e197f' ;;
-    25.12.6:x86_64) digest='21a51b78126b9f4613958fb486112c4ac06fd1461e4df50b028a2e2eea50009e' ;;
+    17.01.7:x86_64) digest='989ff5151978aa7dcef8403d0d8f34cb4b66a63b98a582067064af6383dd3b29' ;;
+    18.06.9:x86_64) digest='854823e38d71bb281a6f87a605b8a70fe4c4500803dfa4c2ef28d0d3a80bd58d' ;;
+    19.07.10:x86_64) digest='cbd38bb28885452f13d4e63fdb5509e57efc8a9e2816467406f97da944fc4cd6' ;;
+    21.02.7:x86_64) digest='f22f1630d8b7827e5bd880d4c4b39a0c5b6611d303d42f8c311b3938660bfd19' ;;
+    22.03.7:aarch64_cortex-a53) digest='4c403ef87870dec0fa8b8aeca7ff20a4f4cdc27c1f3334c01a350dbd8eccd639' ;;
+    22.03.7:x86_64) digest='0b070f359f354af7028e0f2e845fc9c6250d01af4188b56fa1e143eea3bf7748' ;;
+    23.05.6:aarch64_generic) digest='e01debb1cb7c6744f74e53e438ba3eda1c325fc2444ba4944743948071e5e08c' ;;
+    23.05.6:arm_cortex-a15_neon-vfpv4) digest='3235cd6c92666b774c243ab29ffc54e97dbafe9b3c3d74df56230ffad0841c74' ;;
+    23.05.6:x86_64) digest='892feebdbea80a6202c27e780981e449b02cc192ab82ca4c0b18bf766bc0fd73' ;;
+    24.10.8:aarch64_generic) digest='c19382e105208cc3af73dab1f91c340adae0ee39322dcc01e7f660a09084b405' ;;
+    24.10.8:arm_cortex-a15_neon-vfpv4) digest='4179d5e6ea8775884583284396ae704eccf2cef06daef00de5b7708fb512db1f' ;;
+    24.10.8:i386_pentium4) digest='88b00731547793c1aebeadcd02f7f9808bd3ede930450b484f74c4948ce21c6f' ;;
+    24.10.8:x86_64) digest='9bdcdfecab5a0328b1199309b5de037f07a662c9a4dd122ecfe8b837a901a450' ;;
+    25.12.4:aarch64_generic) digest='df1b8f4e36d50bda5b5f7419b7aada494ed692ed784b2bc8ad0a63aa9605b882' ;;
+    25.12.5:aarch64_generic) digest='d83166f796956ff3ec4ec1ca4f3a9e17531a7f7cdff59daf61d53bc7233c6559' ;;
+    25.12.5:arm_cortex-a15_neon-vfpv4) digest='10f5fdc6d443a7f1f303d0f3300b72439364bab1fcfa5d1538ac67b39e4fe033' ;;
+    25.12.5:i386_pentium4) digest='6efdded0ec30844244e794ff88baf66f1d7ba756ba8d062574dfbede0e732610' ;;
+    25.12.5:x86_64) digest='8b680e2cd9ca93a214e33ede96d265f977ab074a98027e30457eae0a116382a9' ;;
+    25.12.6:aarch64_generic) digest='b1c083f74ec945ccda223c8455001e600cc5d04062215ab546b3abf4e8cf4c3f' ;;
+    25.12.6:x86_64) digest='2cc8085d7437a869394611827b43acd19ab4616c669c3a7d1bf9f1ab904318ad' ;;
     *)
         case "$(uname -m):$arch" in
-        i?86:i386*|i?86:386|i?86:x86|x86_64:i386*|x86_64:386|x86_64:x86) digest='c100a5c81e6b0e360173047a2f7b79a36d29e5789a1aff28237a6e7ffdb51b4f' ;;
-        x86_64:x86_64|x86_64:amd64) digest='234f8e203c393bcc63595274007619850cace6517b20421a1cd96e71ce695b0d' ;;
-        aarch64:aarch64_*|aarch64:aarch64|aarch64:arm64) digest='ec0a2396f312ed48dc60996f1cdeabf812b4844413b98ca20f53b0914bf58653' ;;
-        armv[5-8]*:arm_arm926*|armv[5-8]*:arm_xscale*|armv[5-8]*:arm_fa526*|armv[5-8]*:armv5) digest='b736153ac067d04e9b01597a603817bdb9cc8afc448224de38ea8f749a4a5925' ;;
-        armv[678]*:arm_arm1176*|armv[678]*:arm_mpcore*|armv[678]*:armv6) digest='e19f206b158d4776d045452b18f9969a9364f5ec73acaf9565f03601d8c9e97d' ;;
-        armv[78]*:arm_cortex-a*|armv[78]*:armv7) digest='1e76eb43c201aaef7129eec8e2c5f2a2ca153cb0d39b94ea561fd11c12428a92' ;;
-        mips*:mips_*|mips*:mips) digest='2d4aeaca9e8d0fd005abfae10c99817bac92bbaae156da3c50b42305c0d65d6b' ;;
-        mips*:mipsel_*|mips*:mipsle) digest='f879290192de523cfe304f66ddf917597663bbd33fe28f29bfdd1aaaf8cfc2cd' ;;
+        i?86:i386*|i?86:386|i?86:x86|x86_64:i386*|x86_64:386|x86_64:x86) digest='b63af6fe8b242e1aaacfbbada4551acb4ba5de283e3de098cd7d16401f8cbe86' ;;
+        x86_64:x86_64|x86_64:amd64) digest='171d69e2caca12a98d6138c91d707ec78fdc52d1095052ca9a0b7139b123cb67' ;;
+        aarch64:aarch64_*|aarch64:aarch64|aarch64:arm64) digest='85da0763ad9037b782b2ba7505a979bff105854811ab765ace18624874fd5fc1' ;;
+        armv[5-8]*:arm_arm926*|armv[5-8]*:arm_xscale*|armv[5-8]*:arm_fa526*|armv[5-8]*:armv5) digest='8bd992a7d948df95323728a04df57550f8dd32404a4d1c8e3d24ee388a51ac78' ;;
+        armv[678]*:arm_arm1176*|armv[678]*:arm_mpcore*|armv[678]*:armv6) digest='949bddb8312c907b3da813d27de8374965b53c1ff1611801e0341999645d1b5a' ;;
+        armv[78]*:arm_cortex-a*|armv[78]*:armv7) digest='02a3994b5e225e016d832ca0fb0871d55ec8a7ce0142ad54dac61c6780496315' ;;
+        mips*:mips_*|mips*:mips) digest='2ecd4d469f4e65b02629de0fcbde23d543775c866c236e3dec0ec2fc2621908c' ;;
+        mips*:mipsel_*|mips*:mipsle) digest='862a49c9a6c94c50eaa491603316c8452d1e0bc510322c64d0a312a226344ce9' ;;
         *) fail 'для процессора этого роутера пока нет подписанной сборки Luch' ;;
         esac ;;
 esac
